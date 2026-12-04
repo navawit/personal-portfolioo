@@ -8,11 +8,10 @@ Open `index.html` in a browser, or serve this folder with any static file server
 
 ## Deploy to Vercel
 
-Import the repository with its top-level folder as the Vercel project root. The
-top-level `vercel.json` publishes this folder as the static site output; no
-framework preset, build command, or install command is required. If you set the
-Vercel project root to this folder instead, the top-level Vercel configuration
-will not be used.
+The repository is a static HTML/CSS/JavaScript site, so it does not need Vite or
+an install step. Keep the Vercel project root at the repository root; the
+top-level `vercel.json` sets the framework to Other, disables build/install
+commands, and publishes the root files directly.
 
 ## Customize
 
